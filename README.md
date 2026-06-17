@@ -1,16 +1,15 @@
 # Handwritten-Digit-Dataset
-[![CodeFactor](https://www.codefactor.io/repository/github/jc-progjava/handwritten-digit-dataset/badge)](https://www.codefactor.io/repository/github/jc-progjava/handwritten-digit-dataset)
 
 A collection of 107,730 28x28 PNG files of digits from 0-9 for use in machine learning.
 
 **Note:** these images are not from MNIST and are original. They were created with various data augmentation techniques, which were performed on the digits.
 
-The dataset can be found [here](https://github.com/JC-ProgJava/Handwritten-Digit-Dataset/releases), and is updated there. You can download it [here](https://www.kaggle.com/jcprogjava/handwritten-digits-dataset-not-in-mnist) as well. The dataset consists of 10 folders, one for each digit, and the digits are named '\<digit>\\\<file-number>.png', where \<digit> is the digit it depicts, and \<file-number>, a number ranging from 0 to `the total number of files in the folder - 1`.
+The dataset can be found [here](https://github.com/ChJus/Handwritten-Digit-Dataset/releases), and is updated there. You can download it [here](https://www.kaggle.com/jcprogjava/handwritten-digits-dataset-not-in-mnist) as well. The dataset consists of 10 folders, one for each digit, and the digits are named '\<digit>\\\<file-number>.png', where \<digit> is the digit it depicts, and \<file-number>, a number ranging from 0 to `the total number of files in the folder - 1`.
 
 
 ## Creating your own dataset
 
-You can create your own dataset [here](https://jc-progjava.github.io/Handwritten-Digit-Dataset/), do note that it takes a while for the data to download (~10-15 minutes for 29160 files, I find focusing on the tab makes the progress faster).
+You can create your own dataset [here](https://chjus.github.io/Handwritten-Digit-Dataset/), do note that it takes a while for the data to download (~10-15 minutes for 29160 files, I find focusing on the tab makes the progress faster).
 
 Steps:
 1. Draw the digit using the canvas box at the center of the screen using your mouse.
